@@ -1,0 +1,25 @@
+{
+    "NXB669357": {
+        "account_id": "NXB669357",
+        "user": {
+            "name": "Pranjal Choudha",
+            "age": 18,
+            "email": "pranjalspin@gmail.com",
+            "phone": 9089311879,
+            "address": "India"
+        },
+        "salt": "63e821868b52870c5acabdbdbb3e75fa",
+        "pin_hash": "d08523b659920a7443e494561fe14b66b3fd8b24e91c8ff3b68ce699c7957c5e",
+        "balance": 8000000,
+        "created_at": "2026-12-02 21:18:34",
+        "transactions": [
+            {
+                "transaction_id": "3f1d8184ecdd494b86e889d6c764c9d7",
+                "transaction_type": "DEPOSIT",
+                "amount": 8000000,
+                "balance_after": 8000000,
+                "timestamp": "2026-12-02 21:19:40"
+            }
+        ]
+    }
+}
